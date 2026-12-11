@@ -1,4 +1,3 @@
-//Project 2
 //Name: Arman Imam
 
 #include <stdio.h>
